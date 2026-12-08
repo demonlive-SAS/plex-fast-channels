@@ -380,8 +380,7 @@ def build_m3u(channels: dict[str, dict], auths: dict[str, Auth], epg_url: str, d
         if not key or not auth:
             continue
         name = m3u_attr(ch.get("name") or gk)
-        genres = ch.get("genres") or []
-        group = m3u_attr(genres[0]) if genres else DEFAULT_GROUP
+        group = DEFAULT_GROUP
         lines.append(
             f'#EXTINF:-1 channel-id="plex-{m3u_attr(gk)}" tvg-id="{m3u_attr(gk)}" '
             f'tvg-name="{name}" tvg-logo="{m3u_attr(ch.get("logo"))}" group-title="{group}",{name}'
