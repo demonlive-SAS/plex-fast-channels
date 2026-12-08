@@ -4,7 +4,7 @@ on:
   schedule:
     # Every 6 hours – refreshes tokens + EPG; channels.json reused unless stale
     - cron: "0 */6 * * *"
-    # Weekly channel list refresh – every Monday at 03:00 UTC
+    # Weekly channel list refresh – every Sunday at 03:00 UTC
     - cron: "0 3 * * 0"
 
   workflow_dispatch:
